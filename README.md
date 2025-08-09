@@ -37,7 +37,7 @@ The API is secured using token-based authentication.
 
 **1. Clone the Repository:**
 
-git clone https://github.com/your-username/translationservice.git
+git clone https://github.com/yasirraza95/translationservice.git
 cd translationservice
 
 **2. Database Configuration:**
